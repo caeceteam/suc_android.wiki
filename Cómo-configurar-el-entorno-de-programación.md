@@ -17,6 +17,8 @@
 2. Volver al menú Más, acceder a las opciones del desarrollador y tildar la opción "Depuración USB".
 3. Dependiendo el windows es necesario descargar el driver del telefono, primero probar si el Android Studio detecta el telefono al darle play a un proyecto, de no detectarlo seguir los pasos del siguiente link: https://developer.android.com/studio/run/oem-usb.html?hl=es-419#Drivers
 
-https://developer.android.com/studio/run/oem-usb.html?hl=es-419#Drivers
+## Descargar Virtual Machine de Android
+
+1. Descargar la version free de genymotion: https://www.genymotion.com/fun-zone/
 
 
