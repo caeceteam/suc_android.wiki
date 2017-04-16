@@ -19,6 +19,6 @@
 
 ## Descargar Virtual Machine de Android
 
-1. Descargar la version free de genymotion: https://www.genymotion.com/fun-zone/
-
+1. Descargar la version free de genymotion: https://www.genymotion.com/fun-zone/ (Elegir con o sin Virtual Box dependiendo si ya lo tenemos instalado)
+2. Descargar el plugin para Android Studio siguiendo estas instrucciones: https://docs.genymotion.com/pdf/PDF_Plugin_for_Android_Studio/Plugin-for-Android-Studio-1.0.7-Guide.pdf
 
